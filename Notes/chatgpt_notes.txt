@@ -2,3 +2,6 @@
 2.Prompts
 3.Outputs https://chatgpt.com/share/6b238560-04bc-83e8-9529-6278e59c7304
 4.Output Parsers https://chatgpt.com/share/6b24c888-8780-83ee-99a5-a22c72dcd7e7
+5.Chain https://chatgpt.com/share/6b2550b3-1b50-83e8-8459-8c7fd219a483
+6.Runnables https://chatgpt.com/share/6b256327-c110-83ee-98b6-7bb8993d5115
+7.Runnables Types 
