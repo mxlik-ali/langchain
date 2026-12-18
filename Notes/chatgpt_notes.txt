@@ -1,0 +1,4 @@
+1.LLMs
+2.Prompts
+3.Outputs https://chatgpt.com/share/6b238560-04bc-83e8-9529-6278e59c7304
+4.Output Parsers https://chatgpt.com/share/6b24c888-8780-83ee-99a5-a22c72dcd7e7
